@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Nelson 👋
 
-<!--
-**lehrerNelson/lehrerNelson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou professor de **Matemática** e **Lógica Computacional** no **Colégio Estadual Pedro Macedo**, no Paraná. Uso o GitHub em sala de aula para ensinar terminal, Git e programação em C — e para organizar materiais das minhas turmas.
 
-Here are some ideas to get you started:
+## O que você encontra aqui
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[primeiroN](https://github.com/lehrerNelson/primeiroN)** — repositório da turma do 1º ano N: primeiros passos com terminal, Git/GitHub e C nas aulas de AMS.
+- **[teoriaDosConjuntos](https://github.com/lehrerNelson/teoriaDosConjuntos)** — conjuntos e relações: material de estudo e exercícios de Matemática.
+
+## Ferramentas que uso
+
+Git · GitHub · C · Google Classroom · Canva
+
+## Contato
+
+📧 almeida.junior.nelson@escola.pr.gov.br
