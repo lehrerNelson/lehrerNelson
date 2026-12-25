@@ -14,5 +14,3 @@ Git · GitHub · C · Google Classroom · Canva
 ## Contato
 
 📧 almeida.junior.nelson@escola.pr.gov.br
-
-_Perfil mantido em conjunto por Nelson e Gov._
