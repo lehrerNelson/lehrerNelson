@@ -1,5 +1,7 @@
 # Tonk'peh, nash-veh su'us-ek'tal savensu Nelson 🖖🏿
 
+<sub>*(Olá, eu sou o professor de Matemática Nelson.)*</sub>
+
 Sou professor de **Matemática** e **Lógica Computacional** no **Colégio Estadual Pedro Macedo**, no Paraná. Uso o GitHub em sala de aula para ensinar terminal, Git e programação em C — e para organizar materiais das minhas turmas.
 
 ## O que você encontra aqui
