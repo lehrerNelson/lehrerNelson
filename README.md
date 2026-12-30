@@ -16,3 +16,7 @@ Git · GitHub · C · Google Classroom · Canva
 ## Contato
 
 📧 almeida.junior.nelson@escola.pr.gov.br
+
+A página de Matemática foi migrada e agora está em deploy na Azure, online sempre: https://professormatematica.northcentralus.cloudapp.azure.com
+Obs.: talvez a redefinição de senha ainda não funcione.
+Matemática, a melhor matéria!!
